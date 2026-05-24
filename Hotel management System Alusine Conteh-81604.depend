@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1779190593 source:c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\customer.cpp
+	"Customer.h"
+
+1779190593 c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\customer.h
+	<iostream>
+
+1779190593 source:c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\room.cpp
+	"Room.h"
+
+1779190593 c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\room.h
+	<iostream>
+
+1779465535 source:c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\booking.cpp
+	"Booking.h"
+
+1779465534 c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\booking.h
+	<iostream>
+	"Customer.h"
+	"Room.h"
+
+1779472789 source:c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\hotel.cpp
+	"Hotel.h"
+
+1779472789 c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\hotel.h
+	<iostream>
+	<vector>
+	"Room.h"
+	"Customer.h"
+	"Booking.h"
+
+1779484203 source:c:\users\my pc\onedrive\desktop\c++ project hotel management system\hotel management system alusine conteh-81604\main.cpp
+	<iostream>
+	"Hotel.h"
+
